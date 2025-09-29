@@ -1,0 +1,22 @@
+public class MinutesToYearsDays {
+    public static void main(String[] args) {
+        // Given minutes
+        long minutes = 3456789;
+
+        // Constants
+        long minutesInHour = 60;
+        long hoursInDay = 24;
+        long daysInYear = 365;
+
+        // Convert minutes to days
+        long totalDays = minutes / (minutesInHour * hoursInDay);
+
+        // Find years and remaining days
+        long years = totalDays / daysInYear;
+        long days = totalDays % daysInYear;
+
+        // Output
+        System.out.println(minutes + " minutes is approximately " 
+                           + years + " years and " + days + " days.");
+    }
+}
